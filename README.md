@@ -1,6 +1,6 @@
 # ThreadTarget: Tracing Abuse of Public Figures in Multilingual Conversations
 
-Run the commands from the extracted `ThreadTarget` directory.
+This is code for paper `ThreadTarget: Tracing Abuse of Public Figures in Multilingual Conversations`. Run the commands from the extracted `ThreadTarget` directory.
 
 ## 1. Read the dataset
 
@@ -55,5 +55,3 @@ The offline run uses archived T1 and T2 predictions and T3 overlap counts from `
    ```
 
    To run a single model comparison, insert `context` or `reading` after `evaluate.py`. The script uses the visible CUDA devices or falls back to CPU. Greedy decoding uses the paper’s JSON grammar and a 2,048-token output budget. Full runs require all relevant groups.
-
-New runs score T3 against the released original-text positions. The offline paper results use archived overlap counts on translated text, so the T3 scores can differ.
